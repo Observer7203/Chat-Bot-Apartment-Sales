@@ -1,0 +1,37 @@
+# Основные зависимости для AstoriaBot
+python-telegram-bot==20.7
+aiogram==3.3.0
+python-dotenv==1.0.0
+gspread==5.12.0
+google-auth==2.25.2
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+redis==5.0.1
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+babel==2.13.1
+pyyaml==6.0.1
+apscheduler==3.10.4
+aiohttp==3.9.1
+pillow==10.1.0
+loguru==0.7.2
+
+# AI и NLP зависимости
+openai==1.6.1
+langchain==0.1.0
+transformers==4.36.0
+sentence-transformers==2.2.2
+numpy==1.24.3
+pandas==2.0.3
+scikit-learn==1.3.2
+nltk==3.8.1
+spacy==3.7.2
+
+# Опциональные AI провайдеры
+anthropic==0.7.8  # Claude API
+google-generativeai==0.3.0  # Google Gemini
+cohere==4.37  # Cohere API
+
+# Speech и Vision (опционально)
+SpeechRecognition==3.10.1  # Для голосовых сообщений
+opencv-python==4.8.1.78  # Для обработки изображений
